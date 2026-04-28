@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Ijazah S1 Ilmu Komputer",
+    "owner": "Ahmad Fauzi",
+    "institution": "Universitas Teknologi Bandung",
+    "type": "Ijazah",
+    "status": "verified",
+    "date": "2024-06-15"
+  },
+  {
+    "id": "2",
+    "title": "Sertifikat TOEFL ITP",
+    "owner": "Siti Rahayu",
+    "institution": "ETS International",
+    "type": "Sertifikat",
+    "status": "verified",
+    "date": "2024-03-10"
+  },
+  {
+    "id": "3",
+    "title": "Transkrip Nilai S1",
+    "owner": "Budi Santoso",
+    "institution": "Universitas Gadjah Mada",
+    "type": "Transkrip",
+    "status": "pending",
+    "date": "2024-08-01"
+  },
+  {
+    "id": "4",
+    "title": "Sertifikat Magang",
+    "owner": "Dewi Lestari",
+    "institution": "PT. Teknologi Nusantara",
+    "type": "Sertifikat",
+    "status": "verified",
+    "date": "2023-12-20"
+  }
+]
